@@ -28,18 +28,23 @@ A full-stack E-Commerce web application built using the **MERN Stack** (MongoDB,
 ---
 
 ## Backend Setup
+```bash
 cd backend
 npm install
-# Add your MongoDB URI and JWT secret to .env
 npm run server
+```
 
 ## Frontend Setup
+```bash
 cd frontend
 npm install
 npm start
+```
 
 ## Admin Setup
+```bash
 cd frontend
 npm install
 npm start
+```
 
